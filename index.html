@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abg. Maikol Cuevas | Servicios Jurídicos</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        legalBlue: '#253c56',
+                        legalGold: '#c5a059',
+                        legalLight: '#f4f6f9',
+                        legalDark: '#121e2b'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f4f6f9 0%, #e2e8f0 100%);
+        }
+        .bio-btn-img {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .bio-btn-img:hover {
+            transform: translateY(-3px) scale(1.015);
+            box-shadow: 0 12px 20px -5px rgba(37, 60, 86, 0.25);
+        }
+        .bio-btn-img:active {
+            transform: translateY(-1px) scale(0.99);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #253c56;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-between p-4 md:p-8 text-[#1a1a1a]">
+
+    <!-- Elementos decorativos de fondo profesionales -->
+    <div class="fixed inset-0 pointer-events-none overflow-hidden opacity-30 z-0">
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-legalBlue rounded-full blur-3xl opacity-10"></div>
+        <div class="absolute bottom-10 right-10 w-80 h-80 bg-legalGold rounded-full blur-3xl opacity-10"></div>
+    </div>
+
+    <!-- Contenedor Principal -->
+    <main class="w-full max-w-md bg-white rounded-3xl shadow-xl border border-slate-100 overflow-hidden z-10 my-auto">
+        
+        <!-- Banner Superior -->
+        <div class="h-32 bg-[#253c56] relative flex items-center justify-center">
+            <!-- Icono decorativo de balanza de fondo -->
+            <i class="fa-solid fa-scale-balanced text-white/5 text-8xl absolute right-4 bottom-2"></i>
+            <div class="absolute -bottom-12">
+                <div class="relative">
+                    <!-- Foto de Perfil / Avatar elegante -->
+                    <div class="w-24 h-24 rounded-full border-4 border-white bg-white shadow-lg overflow-hidden flex items-center justify-center">
+                        <img src="https://placehold.co/150x150/253c56/ffffff?text=MC" alt="Abg. Maikol Cuevas" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/150x150/253c56/ffffff?text=MC'">
+                    </div>
+                    <!-- Insignia de Verificado/Colegiado -->
+                    <span class="absolute bottom-1 right-1 bg-legalGold text-white text-xs px-1.5 py-0.5 rounded-full border-2 border-white shadow flex items-center justify-center" title="Abogado Colegiado Activo">
+                        <i class="fa-solid fa-gavel text-[10px]"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Información del Profesional -->
+        <div class="text-center pt-16 px-6 pb-4">
+            <h1 class="text-2xl font-bold text-legalBlue tracking-tight">Abg. Maikol Cuevas</h1>
+            <p class="text-sm font-semibold text-legalGold uppercase tracking-wider mt-1">Consultor & Litigante Jurídico</p>
+            <p class="text-sm text-slate-500 mt-3 leading-relaxed">
+                Experiencia en litigio y estrategia penal, defiendo la libertad, la justicia y los derechos constitucionales de mis clientes con rigurosidad técnica y absoluta confidencialidad.
+            </p>
+            
+            <!-- Credenciales rápidas -->
+            <div class="flex justify-center gap-2 mt-4 flex-wrap">
+                <span class="bg-slate-100 text-slate-700 text-xs font-medium px-2.5 py-1 rounded-full border border-slate-200">
+                    <i class="fa-solid fa-graduation-cap text-legalBlue mr-1"></i> Magíster en Derecho
+                </span>
+                <span class="bg-slate-100 text-slate-700 text-xs font-medium px-2.5 py-1 rounded-full border border-slate-200">
+                    <i class="fa-solid fa-shield-halved text-legalBlue mr-1"></i> +10 Años de Exp.
+                </span>
+            </div>
+        </div>
+
+        <!-- Botones de Enlace (Los 5 Servicios Clave con Imágenes) -->
+        <div class="px-6 pb-6 space-y-4">
+            
+            <!-- BOTÓN 1: Agendar Consulta Virtual (Imagen) -->
+            <a href="https://wa.link/3hp7rc" target="_blank" class="bio-btn-img w-full block rounded-2xl overflow-hidden shadow-sm border border-slate-100 focus:outline-none focus:ring-2 focus:ring-legalBlue/40">
+                <img src="https://i.postimg.cc/wMGK4tvb/Copia-de-Abogado.png" 
+                     alt="1. Agenda Tu Consulta Virtual" 
+                     class="w-full h-auto object-cover block" 
+                     onerror="handleImageError(this, 'agenda')">
+            </a>
+
+            <!-- BOTÓN 2: Derecho Corporativo y Empresas (Imagen) -->
+            <button onclick="openServiceDetail('corp')" class="bio-btn-img w-full block rounded-2xl overflow-hidden shadow-sm border border-slate-100 focus:outline-none focus:ring-2 focus:ring-legalBlue/40">
+                <img src="https://i.postimg.cc/0jBgX6QZ/Copia-de-Abogado-(1).png" 
+                     alt="2. Derecho Corporativo" 
+                     class="w-full h-auto object-cover block" 
+                     onerror="handleImageError(this, 'corp')">
+            </button>
+
+            <!-- BOTÓN 3: Asesoría Civil e Inmobiliaria (Imagen) -->
+            <button onclick="openServiceDetail('civil')" class="bio-btn-img w-full block rounded-2xl overflow-hidden shadow-sm border border-slate-100 focus:outline-none focus:ring-2 focus:ring-legalBlue/40">
+                <img src="https://i.postimg.cc/vTNR21Bh/Copia-de-Abogado-(2).png" 
+                     alt="3. Civil e Inmobiliario" 
+                     class="w-full h-auto object-cover block" 
+                     onerror="handleImageError(this, 'civil')">
+            </button>
+
+            <!-- BOTÓN 4: Defensa Penal y Litigios (Imagen) -->
+            <button onclick="openServiceDetail('penal')" class="bio-btn-img w-full block rounded-2xl overflow-hidden shadow-sm border border-slate-100 focus:outline-none focus:ring-2 focus:ring-legalBlue/40">
+                <img src="https://i.postimg.cc/kGprYV4Q/Copia-de-Abogado-(3).png" 
+                     alt="4. Defensa Penal y Litigios" 
+                     class="w-full h-auto object-cover block" 
+                     onerror="handleImageError(this, 'penal')">
+            </button>
+
+            <!-- BOTÓN 5: Ubicación de Oficina (Imagen) -->
+            <a href="https://maps.app.goo.gl/fwFwJHruaSEQ5z9m9" target="_blank" class="bio-btn-img w-full block rounded-2xl overflow-hidden shadow-sm border border-slate-100 focus:outline-none focus:ring-2 focus:ring-legalBlue/40">
+                <img src="https://i.postimg.cc/x84rpkCL/Copia-de-Abogado-(4).png" 
+                     alt="5. Cómo llegar a nuestra oficina" 
+                     class="w-full h-auto object-cover block" 
+                     onerror="handleImageError(this, 'maps')">
+            </a>
+        </div>
+
+        <!-- Redes Sociales y Contacto Rápido -->
+        <div class="bg-slate-50 border-t border-slate-100 p-6">
+            <div class="flex justify-center gap-4">
+                <a href="https://wa.me/#" target="_blank" class="w-10 h-10 rounded-full bg-emerald-50 text-emerald-600 hover:bg-emerald-100 flex items-center justify-center transition-colors shadow-sm" title="WhatsApp">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="w-10 h-10 rounded-full bg-blue-50 text-blue-700 hover:bg-blue-100 flex items-center justify-center transition-colors shadow-sm" title="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in text-lg"></i>
+                </a>
+                <a href="mailto:contacto@mendoza-abogados.com" class="w-10 h-10 rounded-full bg-red-50 text-red-600 hover:bg-red-100 flex items-center justify-center transition-colors shadow-sm" title="Correo">
+                    <i class="fa-regular fa-envelope text-lg"></i>
+                </a>
+                <a href="tel:+123456789" class="w-10 h-10 rounded-full bg-slate-100 text-[#253c56] hover:bg-slate-200 flex items-center justify-center transition-colors shadow-sm" title="Llamar Directo">
+                    <i class="fa-solid fa-phone text-sm"></i>
+                </a>
+            </div>
+            
+            <!-- Horario de Atención -->
+            <div class="text-center mt-4">
+                <p class="text-[11px] text-slate-400 flex items-center justify-center gap-1">
+                    <i class="fa-regular fa-clock text-xs"></i> Lunes a Viernes: 09:00 AM - 06:00 PM (GMT-5)
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Sección de Opiniones / Reseñas de Clientes -->
+    <section class="w-full max-w-md mt-6 bg-white/70 backdrop-blur-md rounded-2xl p-5 border border-white/80 shadow-md text-center z-10">
+        <h3 class="text-xs font-bold text-legalBlue uppercase tracking-wider mb-3">Lo que dicen los clientes</h3>
+        <div class="relative overflow-hidden h-24">
+            <!-- Testimonio 1 -->
+            <div id="testimonial-1" class="testimonial-slide absolute inset-0 flex flex-col justify-center items-center transition-opacity duration-500">
+                <p class="text-xs italic text-slate-600 px-4">"Excelente abogado. Nos asesoró en la reestructuración de nuestra empresa con una claridad y efectividad impecable."</p>
+                <span class="text-[10px] font-semibold text-[#253c56] mt-2">- Dr. Carlos Restrepo, CEO TechAndina</span>
+            </div>
+            <!-- Testimonio 2 -->
+            <div id="testimonial-2" class="testimonial-slide absolute inset-0 flex flex-col justify-center items-center transition-opacity duration-500 opacity-0 pointer-events-none">
+                <p class="text-xs italic text-slate-600 px-4">"Rapidez, seriedad y una excelente gestión en el proceso de compra de nuestra nueva propiedad corporativa."</p>
+                <span class="text-[10px] font-semibold text-[#253c56] mt-2">- Laura Bermúdez, Directora de Operaciones</span>
+            </div>
+        </div>
+        <!-- Indicadores de Carusel -->
+        <div class="flex justify-center gap-1.5 mt-2">
+            <span id="dot-1" class="w-2 h-2 rounded-full bg-legalBlue transition-all duration-300"></span>
+            <span id="dot-2" class="w-2 h-2 rounded-full bg-slate-300 transition-all duration-300"></span>
+        </div>
+    </section>
+
+    <!-- Footer de la Página -->
+    <footer class="text-center py-6 text-xs text-slate-400 z-10">
+        <p>&copy; 2026 Maikol Cuevas Abogados. Todos los derechos reservados.</p>
+        <p class="mt-1">Diseñado con un estándar de excelencia jurídica y ética profesional.</p>
+    </footer>
+
+    <!-- ================= MODALS & POPUPS ================= -->
+
+    <!-- MODAL 1: AGENDA DE CONSULTA -->
+    <div id="agendaModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden opacity-0 transition-opacity duration-300">
+        <div class="bg-white w-full max-w-sm rounded-3xl overflow-hidden shadow-2xl border border-slate-100 transform scale-95 transition-transform duration-300">
+            <!-- Encabezado Modal -->
+            <div class="bg-[#253c56] p-5 text-white relative">
+                <button onclick="closeModal('agendaModal')" class="absolute top-4 right-4 text-white/80 hover:text-white transition-colors">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-legalGold">
+                        <i class="fa-solid fa-calendar-days text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-base">Agendar Asesoría</h3>
+                        <p class="text-xs text-slate-300">Selecciona el tipo de consulta</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Cuerpo Modal -->
+            <div class="p-5 space-y-3">
+                <p class="text-xs text-slate-500 mb-2">Por favor, elige la duración para coordinar la videollamada a través de Zoom o Teams:</p>
+                
+                <button onclick="selectAgendaOption('Consulta Express (30 Minutos) - Ideal para dudas rápidas')" class="w-full flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:border-legalGold hover:bg-amber-50/20 text-left transition-colors group">
+                    <div>
+                        <span class="block text-xs font-bold text-slate-800">Consulta Express</span>
+                        <span class="block text-[10px] text-slate-500">Duración: 30 Minutos</span>
+                    </div>
+                    <span class="text-xs font-semibold text-legalBlue bg-slate-100 group-hover:bg-legalGold group-hover:text-white px-2.5 py-1 rounded-lg transition-colors">$45 USD</span>
+                </button>
+
+                <button onclick="selectAgendaOption('Asesoría Especializada (1 Hora) - Análisis a fondo de tu caso')" class="w-full flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:border-legalGold hover:bg-amber-50/20 text-left transition-colors group">
+                    <div>
+                        <span class="block text-xs font-bold text-slate-800">Asesoría Especializada</span>
+                        <span class="block text-[10px] text-slate-500">Duración: 60 Minutos</span>
+                    </div>
+                    <span class="text-xs font-semibold text-legalBlue bg-slate-100 group-hover:bg-legalGold group-hover:text-white px-2.5 py-1 rounded-lg transition-colors">$80 USD</span>
+                </button>
+
+                <!-- Formulario de Agenda Oculto que se revela al elegir -->
+                <div id="agendaFormArea" class="hidden pt-3 border-t border-slate-100 space-y-2.5">
+                    <p class="text-[11px] font-semibold text-legalGold" id="selectedServiceLabel"></p>
+                    <input type="text" id="agendaName" placeholder="Tu Nombre Completo" class="w-full text-xs p-2.5 border border-slate-200 rounded-lg focus:outline-none focus:border-legalBlue">
+                    <input type="email" id="agendaEmail" placeholder="Correo Electrónico" class="w-full text-xs p-2.5 border border-slate-200 rounded-lg focus:outline-none focus:border-legalBlue">
+                    <input type="tel" id="agendaPhone" placeholder="Teléfono de Contacto" class="w-full text-xs p-2.5 border border-slate-200 rounded-lg focus:outline-none focus:border-legalBlue">
+                    <button onclick="submitAgenda()" class="w-full bg-[#253c56] text-white py-2 rounded-lg text-xs font-semibold hover:bg-slate-800 transition-colors">Solicitar Reserva</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: DETALLES DE SERVICIOS -->
+    <div id="serviceModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden opacity-0 transition-opacity duration-300">
+        <div class="bg-white w-full max-w-sm rounded-3xl overflow-hidden shadow-2xl border border-slate-100 transform scale-95 transition-transform duration-300">
+            <!-- Encabezado Modal Dinámico -->
+            <div class="bg-[#253c56] p-5 text-white relative">
+                <button onclick="closeModal('serviceModal')" class="absolute top-4 right-4 text-white/80 hover:text-white transition-colors">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+                <div class="flex items-center gap-3">
+                    <div id="serviceIconContainer" class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-legalGold">
+                        <!-- Icono Dinámico -->
+                    </div>
+                    <div>
+                        <h3 id="serviceTitle" class="font-bold text-base">Título de Servicio</h3>
+                        <p class="text-xs text-slate-300">Área de Especialización</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contenido Modal Dinámico -->
+            <div class="p-5 space-y-4">
+                <div class="space-y-2 text-xs text-slate-600 leading-relaxed">
+                    <p id="serviceDescription1"></p>
+                    <p id="serviceDescription2"></p>
+                </div>
+
+                <!-- Lista de Sub-servicios -->
+                <div>
+                    <h4 class="text-xs font-bold text-[#253c56] mb-2">Áreas de Acción Específicas:</h4>
+                    <ul id="serviceBullets" class="space-y-1.5 text-xs text-slate-700">
+                        <!-- Bullets Dinámicos -->
+                    </ul>
+                </div>
+
+                <!-- CTA del Modal de Servicio -->
+                <div class="pt-2 border-t border-slate-100">
+                    <button onclick="triggerContactFromService()" class="w-full bg-legalGold text-white py-2.5 rounded-xl text-xs font-bold hover:bg-amber-600 transition-colors flex items-center justify-center gap-2 shadow-sm">
+                        <i class="fa-solid fa-comments"></i> Consultar sobre este servicio
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 3: PRESUPUESTO PERSONALIZADO -->
+    <div id="quoteModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden opacity-0 transition-opacity duration-300">
+        <div class="bg-white w-full max-w-sm rounded-3xl overflow-hidden shadow-2xl border border-slate-100 transform scale-95 transition-transform duration-300">
+            <!-- Encabezado Modal -->
+            <div class="bg-[#253c56] p-5 text-white relative">
+                <button onclick="closeModal('quoteModal')" class="absolute top-4 right-4 text-white/80 hover:text-white transition-colors">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-legalGold">
+                        <i class="fa-solid fa-file-invoice-dollar text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-base">Solicitar Presupuesto</h3>
+                        <p class="text-xs text-slate-300">Respuesta promedio en menos de 24 horas</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cuerpo Modal / Formulario -->
+            <form id="quoteForm" onsubmit="submitQuoteForm(event)" class="p-5 space-y-3">
+                <div>
+                    <label class="block text-[10px] font-bold text-slate-500 uppercase tracking-wider mb-1">Nombre Completo</label>
+                    <input type="text" required id="quoteName" class="w-full text-xs p-2.5 border border-slate-200 rounded-lg focus:outline-none focus:border-legalBlue bg-slate-50" placeholder="Ej. Juan Pérez">
+                </div>
+
+                <div>
+                    <label class="block text-[10px] font-bold text-slate-500 uppercase tracking-wider mb-1">Correo Electrónico</label>
+                    <input type="email" required id="quoteEmail" class="w-full text-xs p-2.5 border border-slate-200 rounded-lg focus:outline-none focus:border-legalBlue bg-slate-50" placeholder="juan@ejemplo.com">
+                </div>
+
+                <div>
+                    <label class="block text-[10px] font-bold text-slate-500 uppercase tracking-wider mb-1">Especialidad del Caso</label>
+                    <select id="quoteCategory" class="w-full text-xs p-2.5 border border-slate-200 rounded-lg focus:outline-none focus:border-legalBlue bg-slate-50">
+                        <option value="corporativo">Derecho Corporativo y Empresas</option>
+                        <option value="civil">Asuntos Civiles e Inmobiliarios</option>
+                        <option value="penal">Derecho Penal y Procesal</option>
+                        <option value="otro">Otro Asunto Legal</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-[10px] font-bold text-slate-500 uppercase tracking-wider mb-1">Describe brevemente tu caso</label>
+                    <textarea required id="quoteMessage" rows="3" class="w-full text-xs p-2.5 border border-slate-200 rounded-lg focus:outline-none focus:border-legalBlue bg-slate-50 resize-none" placeholder="Bríndanos detalles breves para poder brindarte una cotización más precisa..."></textarea>
+                </div>
+
+                <div class="pt-2">
+                    <button type="submit" class="w-full bg-[#253c56] text-white py-2.5 rounded-xl text-xs font-semibold hover:bg-slate-800 transition-colors flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-paper-plane"></i> Enviar Solicitud de Cotización
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MENSAJE DE CONFIRMACIÓN (TOAST PERSONALIZADO - Reemplaza alert()) -->
+    <div id="toastNotification" class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-slate-900 text-white px-5 py-3 rounded-2xl shadow-2xl flex items-center gap-3 z-[100] transform translate-y-20 opacity-0 transition-all duration-300 max-w-sm w-[90%] pointer-events-none">
+        <div class="w-8 h-8 rounded-full bg-emerald-500 flex items-center justify-center text-white shrink-0">
+            <i class="fa-solid fa-circle-check"></i>
+        </div>
+        <div>
+            <p class="text-xs font-bold" id="toastTitle">Solicitud Recibida</p>
+            <p class="text-[10px] text-slate-400" id="toastMessage">Nos pondremos en contacto contigo a la brevedad.</p>
+        </div>
+    </div>
+
+    <!-- Lógica JavaScript para toda la Interactividad -->
+    <script>
+        // Datos de Servicios para el Modal Dinámico
+        const servicesData = {
+            corp: {
+                title: "Derecho Corporativo",
+                subtitle: "Soluciones para Empresas",
+                iconClass: "fa-solid fa-briefcase text-lg",
+                desc1: "Ofrecemos blindaje legal integral para emprendimientos, PyMEs y corporaciones consolidadas. Nos aseguramos de que cada paso comercial de tu negocio esté respaldado jurídicamente.",
+                desc2: "Evita contingencias legales, demandas laborales o multas administrativas estructurando correctamente tus operaciones comerciales desde el inicio.",
+                bullets: [
+                    "Constitución y disolución de sociedades comerciales.",
+                    "Elaboración, revisión y auditoría de contratos mercantiles.",
+                    "Registro de marcas, patentes y propiedad intelectual.",
+                    "Asesoramiento preventivo laboral y corporativo recurrente."
+                ]
+            },
+            civil: {
+                title: "Derecho Civil e Inmobiliario",
+                subtitle: "Protección de tu Patrimonio",
+                iconClass: "fa-solid fa-house-chimney-crack text-lg",
+                desc1: "El patrimonio es el fruto de años de trabajo. Te ayudamos a protegerlo, transferirlo de forma segura o resolver disputas territoriales y de vivienda con la mayor rigurosidad de la ley.",
+                desc2: "Garantizamos transacciones inmobiliarias de compra o arrendamiento con revisiones de títulos exhaustivas para tu tranquilidad.",
+                bullets: [
+                    "Estudios de títulos para compra y venta de inmuebles.",
+                    "Redacción de contratos de arrendamiento e hipotecas.",
+                    "Juicios de restitución de inmuebles y desahucios.",
+                    "Tramitación de herencias, sucesiones y testamentos."
+                ]
+            },
+            penal: {
+                title: "Defensa Penal y Litigios",
+                subtitle: "Defensa Firme de tus Derechos",
+                iconClass: "fa-solid fa-scale-unbalanced-flip text-lg",
+                desc1: "Enfrentar un proceso penal o un litigio complejo demanda una defensa técnica, audaz y de alta precisión. Representamos a personas naturales y empresas en disputas judiciales complejas.",
+                desc2: "Nuestro enfoque está en la recopilación rigurosa de evidencias y en trazar la mejor estrategia de defensa amparada en los derechos constitucionales.",
+                bullets: [
+                    "Representación y defensa técnica en juicios penales.",
+                    "Asistencia y asesoría en querellas y denuncias penales.",
+                    "Recursos de apelación y de amparo constitucional.",
+                    "Negociaciones y mecanismos alternativos de resolución de conflictos."
+                ]
+            }
+        };
+
+        // Estado del servicio seleccionado en el flujo
+        let currentlySelectedService = '';
+
+        // Función de seguridad en caso de que las imágenes fallen al cargar (Fallback elegante)
+        function handleImageError(imgElement, type) {
+            const buttonElement = imgElement.parentElement;
+            let fallbackHTML = '';
+            
+            if (type === 'agenda') {
+                fallbackHTML = `
+                    <div class="flex items-center justify-between p-4 bg-[#253c56] text-white rounded-2xl font-semibold w-full">
+                        <div class="flex items-center gap-3 text-left">
+                            <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-legalGold"><i class="fa-solid fa-calendar-check text-lg"></i></div>
+                            <div><span class="block text-sm font-semibold">1. Agenda Tu Consulta Virtual</span><span class="block text-[11px] text-slate-300 font-normal">Videollamada de 30 o 60 mins</span></div>
+                        </div>
+                        <i class="fa-solid fa-chevron-right text-xs text-legalGold"></i>
+                    </div>`;
+            } else if (type === 'corp') {
+                fallbackHTML = `
+                    <div class="flex items-center justify-between p-4 bg-white text-slate-800 rounded-2xl font-semibold border border-slate-200/80 w-full">
+                        <div class="flex items-center gap-3 text-left">
+                            <div class="w-10 h-10 rounded-xl bg-legalBlue/5 flex items-center justify-center text-[#253c56]"><i class="fa-solid fa-briefcase text-lg"></i></div>
+                            <div><span class="block text-sm font-bold text-slate-800">2. Derecho Corporativo</span><span class="block text-[11px] text-slate-500 font-normal">Contratos, marcas y constitución</span></div>
+                        </div>
+                        <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                    </div>`;
+            } else if (type === 'civil') {
+                fallbackHTML = `
+                    <div class="flex items-center justify-between p-4 bg-white text-slate-800 rounded-2xl font-semibold border border-slate-200/80 w-full">
+                        <div class="flex items-center gap-3 text-left">
+                            <div class="w-10 h-10 rounded-xl bg-legalBlue/5 flex items-center justify-center text-[#253c56]"><i class="fa-solid fa-house-chimney-crack text-lg"></i></div>
+                            <div><span class="block text-sm font-bold text-slate-800">3. Civil e Inmobiliario</span><span class="block text-[11px] text-slate-500 font-normal">Compraventas, herencias y arriendos</span></div>
+                        </div>
+                        <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                    </div>`;
+            } else if (type === 'penal') {
+                fallbackHTML = `
+                    <div class="flex items-center justify-between p-4 bg-white text-slate-800 rounded-2xl font-semibold border border-slate-200/80 w-full">
+                        <div class="flex items-center gap-3 text-left">
+                            <div class="w-10 h-10 rounded-xl bg-legalBlue/5 flex items-center justify-center text-[#253c56]"><i class="fa-solid fa-scale-unbalanced-flip text-lg"></i></div>
+                            <div><span class="block text-sm font-bold text-slate-800">4. Defensa Penal y Litigios</span><span class="block text-[11px] text-slate-500 font-normal">Juicios, apelaciones y representación</span></div>
+                        </div>
+                        <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                    </div>`;
+            } else if (type === 'maps') {
+                fallbackHTML = `
+                    <div class="flex items-center justify-between p-4 bg-white text-slate-800 rounded-2xl font-semibold border border-slate-200/80 w-full">
+                        <div class="flex items-center gap-3 text-left">
+                            <div class="w-10 h-10 rounded-xl bg-legalBlue/5 flex items-center justify-center text-[#253c56]"><i class="fa-solid fa-map-location-dot text-lg"></i></div>
+                            <div><span class="block text-sm font-bold text-slate-800">5. Ubicación de la Oficina</span><span class="block text-[11px] text-slate-500 font-normal">Ver ubicación en Google Maps</span></div>
+                        </div>
+                        <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                    </div>`;
+            }
+
+            buttonElement.innerHTML = fallbackHTML;
+            buttonElement.classList.add('p-0');
+        }
+
+        // Funciones para manejo de Modales
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modal.querySelector('div').classList.remove('scale-95');
+                modal.querySelector('div').classList.add('scale-100');
+            }, 10);
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            modal.classList.add('opacity-0');
+            modal.querySelector('div').classList.remove('scale-100');
+            modal.querySelector('div').classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+
+            // Limpieza de estados si es el de agenda
+            if (modalId === 'agendaModal') {
+                document.getElementById('agendaFormArea').classList.add('hidden');
+                currentlySelectedService = '';
+            }
+        }
+
+        // Abrir Modal de Servicio con contenido dinámico
+        function openServiceDetail(serviceKey) {
+            const data = servicesData[serviceKey];
+            if (!data) return;
+
+            currentlySelectedService = data.title;
+
+            // Rellenar datos dinámicos
+            document.getElementById('serviceTitle').innerText = data.title;
+            document.getElementById('serviceIconContainer').innerHTML = `<i class="${data.iconClass}"></i>`;
+            document.getElementById('serviceDescription1').innerText = data.desc1;
+            document.getElementById('serviceDescription2').innerText = data.desc2;
+
+            // Rellenar bullets
+            const bulletsContainer = document.getElementById('serviceBullets');
+            bulletsContainer.innerHTML = '';
+            data.bullets.forEach(bullet => {
+                const li = document.createElement('li');
+                li.className = 'flex items-start gap-2';
+                li.innerHTML = `<i class="fa-solid fa-circle-check text-legalGold mt-0.5 shrink-0"></i> <span>${bullet}</span>`;
+                bulletsContainer.appendChild(li);
+            });
+
+            openModal('serviceModal');
+        }
+
+        // Flujo: De servicio a contacto directo
+        function triggerContactFromService() {
+            closeModal('serviceModal');
+            // Pre-seleccionar la categoría en el formulario de presupuesto
+            const selectElement = document.getElementById('quoteCategory');
+            if (currentlySelectedService.includes("Corporativo")) {
+                selectElement.value = "corporativo";
+            } else if (currentlySelectedService.includes("Civil")) {
+                selectElement.value = "civil";
+            } else if (currentlySelectedService.includes("Penal")) {
+                selectElement.value = "penal";
+            }
+            // Abrir el modal de cotización con un pequeño delay de transición
+            setTimeout(() => {
+                openModal('quoteModal');
+            }, 350);
+        }
+
+        // Flujo de Agenda: Selección de opción
+        function selectAgendaOption(textOption) {
+            const label = document.getElementById('selectedServiceLabel');
+            label.innerText = `Opción Seleccionada: ${textOption}`;
+            
+            const formArea = document.getElementById('agendaFormArea');
+            formArea.classList.remove('hidden');
+        }
+
+        // Enviar Agenda Virtual
+        function submitAgenda() {
+            const name = document.getElementById('agendaName').value.trim();
+            const email = document.getElementById('agendaEmail').value.trim();
+            const phone = document.getElementById('agendaPhone').value.trim();
+
+            if (!name || !email || !phone) {
+                showToast("Faltan Campos", "Por favor completa todos los campos del formulario.", false);
+                return;
+            }
+
+            // Simulación de envío exitoso
+            closeModal('agendaModal');
+            
+            // Limpiar inputs
+            document.getElementById('agendaName').value = '';
+            document.getElementById('agendaEmail').value = '';
+            document.getElementById('agendaPhone').value = '';
+
+            setTimeout(() => {
+                showToast("¡Reserva Solicitada!", "Nos comunicaremos para confirmar el día y hora del encuentro virtual.", true);
+            }, 400);
+        }
+
+        // Formulario de Cotización
+        function submitQuoteForm(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('quoteName').value.trim();
+            const email = document.getElementById('quoteEmail').value.trim();
+            const message = document.getElementById('quoteMessage').value.trim();
+
+            if (!name || !email || !message) {
+                showToast("Campos vacíos", "Por favor completa toda la información requerida.", false);
+                return;
+            }
+
+            closeModal('quoteModal');
+            
+            // Limpiar formulario
+            document.getElementById('quoteForm').reset();
+
+            setTimeout(() => {
+                showToast("¡Solicitud Enviada!", "Hemos recibido los detalles de tu caso. Un asesor jurídico te responderá en breve.", true);
+            }, 400);
+        }
+
+        // Toast de Notificación Reutilizable
+        function showToast(title, message, isSuccess = true) {
+            const toast = document.getElementById('toastNotification');
+            const toastTitle = document.getElementById('toastTitle');
+            const toastMsg = document.getElementById('toastMessage');
+            const iconDiv = toast.querySelector('div');
+
+            toastTitle.innerText = title;
+            toastMsg.innerText = message;
+
+            // Cambiar color del icono según estado
+            if (isSuccess) {
+                iconDiv.className = "w-8 h-8 rounded-full bg-emerald-500 flex items-center justify-center text-white shrink-0";
+                iconDiv.innerHTML = '<i class="fa-solid fa-circle-check"></i>';
+            } else {
+                iconDiv.className = "w-8 h-8 rounded-full bg-amber-500 flex items-center justify-center text-white shrink-0";
+                iconDiv.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i>';
+            }
+
+            // Animación de entrada
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            // Salida automática tras 4 segundos
+            setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 4000);
+        }
+
+        // Rotador de testimonios simple
+        let activeTestimonial = 1;
+        setInterval(() => {
+            const currentSlide = document.getElementById(`testimonial-${activeTestimonial}`);
+            const currentDot = document.getElementById(`dot-${activeTestimonial}`);
+            
+            currentSlide.classList.add('opacity-0', 'pointer-events-none');
+            currentSlide.classList.remove('opacity-100');
+            currentDot.classList.replace('bg-legalBlue', 'bg-slate-300');
+
+            activeTestimonial = activeTestimonial === 1 ? 2 : 1;
+
+            const nextSlide = document.getElementById(`testimonial-${activeTestimonial}`);
+            const nextDot = document.getElementById(`dot-${activeTestimonial}`);
+
+            nextSlide.classList.remove('opacity-0', 'pointer-events-none');
+            nextSlide.classList.add('opacity-100');
+            nextDot.classList.replace('bg-slate-300', 'bg-legalBlue');
+        }, 5000);
+
+        // Cerrar modales si se hace clic fuera del contenido
+        window.onclick = function(event) {
+            const agendaModal = document.getElementById('agendaModal');
+            const serviceModal = document.getElementById('serviceModal');
+            const quoteModal = document.getElementById('quoteModal');
+            
+            if (event.target === agendaModal) closeModal('agendaModal');
+            if (event.target === serviceModal) closeModal('serviceModal');
+            if (event.target === quoteModal) closeModal('quoteModal');
+        }
+    </script>
+</body>
+</html>
